@@ -1,0 +1,1 @@
+"""Municipality data model."""
