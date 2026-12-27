@@ -17,3 +17,7 @@ class City:
     def get_province(self):
         """Return the province."""
         return self._province
+
+    def get_coordinates(self):
+        """Return the coordinates as a (latitude, longitude) tuple of floats."""
+        return (float(self._latitude), float(self._longitude))
