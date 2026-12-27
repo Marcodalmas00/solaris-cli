@@ -9,3 +9,11 @@ class City:
         self._province = province
         self._latitude = latitude
         self._longitude = longitude
+    
+    def get_name(self):
+        """Return the municipality name."""
+        return self._name
+
+    def get_province(self):
+        """Return the province."""
+        return self._province
